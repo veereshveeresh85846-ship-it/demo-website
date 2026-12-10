@@ -1,0 +1,6 @@
+{
+  "name": "Iron House Fitness",
+  "description": "Build strength. Build discipline. Premium strength and conditioning gym featuring memberships, personal training, trial booking, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
